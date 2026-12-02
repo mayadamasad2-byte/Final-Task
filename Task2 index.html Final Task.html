@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>بحث عن JavaScript</title>
+
+<style>
+body {
+    font-family: Arial;
+    background-color: #f2f5fa;
+    color: #222;
+    line-height: 1.9;
+    margin: 30px;
+}
+
+header {
+    background-color: #263b64;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+section {
+    background-color: white;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 12px;
+}
+
+h2 {
+    color: #24558c;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 8px;
+}
+
+img {
+    width: 80%;
+    max-width: 500px;
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+td, th {
+    border: 1px solid #aaa;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background-color: #dce8f7;
+}
+
+pre {
+    background-color: #222;
+    color: #00ff99;
+    padding: 15px;
+    direction: ltr;
+    text-align: left;
+    overflow-x: auto;
+    border-radius: 8px;
+}
+
+footer {
+    text-align: center;
+    background-color: #263b64;
+    color: white;
+    padding: 15px;
+    border-radius: 10px;
+}
+button {
+    background-color: #1769aa;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 10px;
+    font-size: 17px;
+    cursor: pointer;
+    margin: 10px;
+}
+
+button:hover {
+    background-color: #087e8b;
+}
+
+#welcome, #cloudInfo {
+    color: #087e8b;
+    font-size: 18px;
+    font-weight: bold;
+}
+/* تحسين شكل الصفحة */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to left, #e8f0fc, #f5f7fb);
+    color: #222;
+    line-height: 1.9;
+}
+
+/* تنسيق العناوين */
+h1 {
+    font-size: 32px;
+}
+
+h2 {
+    color: #24558c;
+    font-size: 24px;
+}
+
+/* تأثير عند المرور على الأقسام */
+section {
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+section:hover {
+    transform: translateY(-3px);
+}
+
+/* تنسيق الأزرار */
+button {
+    background-color: #263b64;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-size: 17px;
+    cursor: pointer;
+    margin: 10px;
+}
+
+button:hover {
+    background-color: #4169a1;
+}
+
+/* تنسيق الموبايل */
+@media (max-width: 600px) {
+    body {
+        margin: 10px;
+    }
+
+    img {
+        width: 100%;
+    }
+
+    table {
+        font-size: 14px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>بحث عن JavaScript</h1>
+<p>الاسم: ميادة مسعد محمد المحمدي احمد الدريني</p>
+<p>السكشن: 157</p>
+<p>الرقم الجامعي: 2501561</p>
+<p>تحت إشراف: د. مها زغلول</p>
+</header>
+
+<section>
+<h2>1- المقدمة والتعريف</h2>
+
+<h3>المقدمة:</h3>
+<p>
+المواقع زمان كانت ثابتة، المستخدم يدخل يقرا ويمشي.
+لكن مع ظهور JavaScript سنة 1995 بواسطة Brendan Eich،
+أصبحت المواقع تتفاعل مع ضغطات المستخدم لحظيا بدون
+ما الصفحة تحمل من جديد.
+</p>
+
+<h3>ما هي JavaScript؟</h3>
+<p>
+لغة برمجة تعمل داخل المتصفح، مسؤولة عن التفاعل.
+مثال: لما تدوس زرار إعجاب، أو تفتح قائمة،
+أو تظهر رسالة، كل ده JavaScript.
+</p>
+
+<p>هي مع HTML و CSS تكون مثلث تطوير الويب:</p>
+
+<table>
+<tr>
+<th>اللغة</th>
+<th>وظيفتها</th>
+</tr>
+<tr>
+<td>HTML</td>
+<td>الهيكل</td>
+</tr>
+<tr>
+<td>CSS</td>
+<td>الشكل والألوان</td>
+</tr>
+<tr>
+<td>JavaScript</td>
+<td>التفاعل والحركة</td>
+</tr>
+</table>
+
+<img src="https://www.scaler.com/topics/images/what-is-event-listener-javascript_thumbnail.webp"
+alt="JavaScript Button Click">
+
+</section>
+
+<section>
+<h2>2- كيف تعمل مع ضغطات المستخدم؟ والأمثلة</h2>
+
+<h3>كيف تعمل؟</h3>
+
+<p>1- الحدث Event: المستخدم يضغط زرار أو يكتب أو يحرك الماوس.</p>
+
+<p>2- المستمع Event Listener: كود يفضل يسمع الحدث ده.</p>
+
+<p>3- المعالج Handler: دالة تنفذ عند حدوث الحدث.</p>
+
+<p>4- تعديل DOM: تغيير محتوى الصفحة بدون إعادة تحميل.</p>
+
+<h3>أمثلة عملية:</h3>
+
+<ul>
+<li>إظهار نافذة منبثقة Modal عند الضغط.</li>
+<li>التحقق من صحة الإيميل قبل الإرسال.</li>
+<li>تغيير لون زرار بعد الضغط.</li>
+<li>قائمة منسدلة Dropdown Menu.</li>
+</ul>
+
+<h3>مثال الكود:</h3>
+
+<pre>
+&lt;button id="myBtn"&gt;اضغط هنا&lt;/button&gt;
+
+&lt;script&gt;
+const btn = document.getElementById('myBtn');
+
+btn.addEventListener('click', () =&gt; {
+    alert('تم الضغط!');
+});
+&lt;/script&gt;
+</pre>
+
+<h3>صورة توضح التحقق من صحة الفورم:</h3>
+
+<img src="https://miro.medium.com/v2/resize%3Afit%3A1266/1%2ATvajnc0KaYS-osZRAWVk3w.jpeg"
+alt="JavaScript Form Validation">
+
+</section>
+
+<section>
+<h2>3- المميزات والعيوب والخاتمة</h2>
+
+<h3>المميزات:</h3>
+
+<ul>
+<li>تفاعل فوري بدون تحميل الصفحة.</li>
+<li>تحسين تجربة المستخدم UX.</li>
+<li>تعمل على كل المتصفحات والموبايل.</li>
+<li>مكتبات جاهزة مثل React و Vue تسهل العمل.</li>
+</ul>
+
+<h3>العيوب:</h3>
+
+<ul>
+<li>لو المستخدم قفل JS الموقع مش هيتفاعل.</li>
+<li>ممكن تسبب بطء لو الكود كثير.</li>
+</ul>
+
+<h3>الخاتمة:</h3>
+
+<p>
+JavaScript حولت الويب من صفحات ثابتة إلى تطبيقات
+تفاعلية مثل فيسبوك ويوتيوب. فهم طريقة عمل الأحداث
+والـ DOM هو أساس أي مطور ويب ناجح.
+</p>
+
+</section>
+
+<section>
+<h2>المراجع</h2>
+
+<ol dir="ltr">
+<li>MDN Web Docs - JavaScript Guide</li>
+<li>W3Schools.com - JS Events</li>
+<li>Eloquent JavaScript - Marijn Haverbeke 2022</li>
+<li>javascript.info - Introduction to Events</li>
+</ol>
+
+</section>
+<section>
+    <h2>التفاعل مع الزائر</h2>
+
+    <p>اضغط على الزر لعرض رسالة ترحيبية:</p>
+
+    <button onclick="welcomeMessage()">
+        اضغط هنا للترحيب
+    </button>
+
+    <p id="welcome"></p>
+
+    <button onclick="changeBackground()">
+        تغيير لون الخلفية
+    </button>
+</section>
+<footer>
+<p>JavaScript Research - 2026</p>
+</footer>
+<img src="images/form.jpg" alt="Form Validation">
+<img src="images/button.jpg" alt="Button"><script>
+
+// رسالة الترحيب
+function welcomeMessage() {
+    document.getElementById("welcome").innerHTML =
+        "أهلاً وسهلاً بيكم في موقعي البحثي عن JavaScript ❤️";
+}
+
+// تغيير لون الخلفية
+function changeBackground() {
+    document.body.style.backgroundColor = "#dce8f7";
+}
+
+</script>
+    
+</body>
+</html>
